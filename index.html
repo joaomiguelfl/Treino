@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Treino</title>
+<style>
+body{text-align:center;font-family:Arial;padding:50px;background:#111;color:white}
+button{font-size:30px;padding:15px 30px;border-radius:20px;border:none;background:#FF2D00;color:white}
+</style>
+</head>
+<body>
+<h1 id="numero">0</h1>
+<button onclick="clicou()">CLICA AQUI</button>
+
+<script>
+let contador = 0;
+function clicou(){
+  contador = contador + 1;
+  document.getElementById("numero").innerHTML = contador;
+}
+</script>
+</body>
+</html>
